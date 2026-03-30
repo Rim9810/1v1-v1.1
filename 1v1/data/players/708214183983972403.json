@@ -1,0 +1,129 @@
+{
+  "user_id": "708214183983972403",
+  "level": 19,
+  "exp": 58,
+  "gold": 4609,
+  "base_stats": {
+    "hp": 1040,
+    "atk": 140,
+    "def": 58,
+    "spd": 100,
+    "mp": 100
+  },
+  "equipment": {
+    "weapon": {
+      "name": "Moon Cutter",
+      "slot": "weapon",
+      "rarity": "common",
+      "tier": "T2",
+      "main_stat": {
+        "type": "atk",
+        "value": 70.0
+      },
+      "substats": []
+    },
+    "armor": {
+      "name": "Guardian Mail",
+      "slot": "armor",
+      "rarity": "common",
+      "tier": "T4",
+      "main_stat": {
+        "type": "def",
+        "value": 93.60000000000001
+      },
+      "substats": []
+    },
+    "gloves": {
+      "name": "Phantom Claws",
+      "slot": "gloves",
+      "rarity": "rare",
+      "tier": "T3",
+      "main_stat": {
+        "type": "crit_rate",
+        "value": 0.15000000000000002
+      },
+      "substats": [
+        {
+          "type": "atk",
+          "value": 36.0
+        }
+      ]
+    },
+    "pants": {
+      "name": "Leather Pants",
+      "slot": "pants",
+      "rarity": "epic",
+      "tier": "T2",
+      "main_stat": {
+        "type": "def",
+        "value": 26.25
+      },
+      "substats": [
+        {
+          "type": "spd",
+          "value": 10.5
+        },
+        {
+          "type": "lifesteal",
+          "value": 0.035
+        }
+      ]
+    },
+    "ring": {
+      "name": "Assassin Ring",
+      "slot": "ring",
+      "rarity": "common",
+      "tier": "T3",
+      "main_stat": {
+        "type": "armor_pen",
+        "value": 0.15000000000000002
+      },
+      "substats": []
+    },
+    "necklace": {
+      "name": "Royal Pendant",
+      "slot": "necklace",
+      "rarity": "common",
+      "tier": "T3",
+      "main_stat": {
+        "type": "mp",
+        "value": 51.0
+      },
+      "substats": []
+    },
+    "d3": {
+      "name": "Unknown Item",
+      "slot": "d3",
+      "rarity": "rare",
+      "tier": "T1",
+      "main_stat": {
+        "type": "hp",
+        "value": 10.0
+      },
+      "substats": [
+        {
+          "type": "lifesteal",
+          "value": 0.02
+        }
+      ]
+    }
+  },
+  "owned_skills": [
+    "Critical Focus",
+    "Guardian Stance"
+  ],
+  "equipped_skills": [
+    "Critical Focus",
+    "Guardian Stance"
+  ],
+  "skill_stones": {
+    "rare": 2,
+    "epic": 2,
+    "legend": 0
+  },
+  "dungeon_progress": {
+    "highest_unlocked": "D4"
+  },
+  "name": "Rim",
+  "pending_item": null
+}
